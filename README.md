@@ -86,6 +86,7 @@ An academic project focused on managing university laboratories, equipment, and 
 ## 📫 Connect With Me
 
 - **GitHub:** [@Wasim-amin](https://github.com/Wasim-amin)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/wasim-amin-khan0210/)
 
 ---
 
