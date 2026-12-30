@@ -1,49 +1,63 @@
-
 # Hi there, I'm Wasim Amin 👋
 
-### 💻 BS Computer Science Student | Aspiring Software Developer
+### 💻 BS Computer Science Student | Aspiring Software Developer | Digital Marketing Enthusiast
 
-I'm a Computer Science student passionate about software development, problem-solving, and building practical projects. I enjoy learning new technologies and applying my knowledge to real-world challenges.
+I'm a Computer Science student interested in software development, problem-solving, and digital marketing. I enjoy learning new technologies and building practical projects.
 
-- 🎓 Studying **BS Computer Science**
-- 💻 Interested in software development, web development, and mobile applications
-- 🚀 Working on academic projects and improving my development skills
-- 🌱 Continuously learning new technologies and development practices
-- 🤝 Open to collaborating on projects and learning from other developers
+- 🎓 Studying BS Computer Science
+- 💻 Interested in software, web, and mobile app development
+- 📈 Learning digital marketing, SEO, Google Ads, and Google Analytics
+- 🎨 Exploring Canva and digital content creation
+- 🚀 Building academic projects and improving my skills
+- 🤝 Open to collaboration and internship opportunities
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+**Programming Languages**
 - Java
 - C++
 - JavaScript
 
-### Web Development
-- HTML
-- CSS
+**Web Development**
+- HTML and CSS
 - Responsive Web Design
 
-### Tools & Technologies
-- Git & GitHub
+**Mobile Development & Backend**
 - Android Studio
-- Firebase
+- XML
+- Firebase Authentication
+- Cloud Firestore
+
+**Databases & Tools**
 - PostgreSQL
+- Git and GitHub
+
+## 📈 Digital Marketing
+
+- Digital Marketing Fundamentals
+- Search Engine Optimization (SEO)
+- Google Ads Fundamentals
+- Google Analytics Fundamentals
+- Canva and Digital Content Design
+- Social Media Marketing Fundamentals
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 📱 LaundryGo — Smart Laundry Application
-An Android application project focused on laundry pickup and delivery services.
+
+An Android application project for laundry pickup and delivery services.
 
 - **Platform:** Android
-- **Languages:** Java, XML
+- **Languages:** Java and XML
 - **Backend:** Firebase Authentication and Cloud Firestore
 
 ### 🧪 University Smart Lab & Equipment Management System
-An academic project focused on managing university laboratories, equipment, and reservations.
+
+An academic project for managing university laboratories, equipment, and reservations.
 
 - **Database:** PostgreSQL
 - **Focus:** Equipment management, laboratory reservations, and database integrity
@@ -52,11 +66,11 @@ An academic project focused on managing university laboratories, equipment, and 
 
 ## 🎯 Current Goals
 
-- Strengthen my programming and problem-solving skills
-- Build useful software and database-driven applications
-- Improve my understanding of software engineering
-- Contribute to collaborative projects
-- Prepare for software development internships and industry opportunities
+- Improve programming and problem-solving skills
+- Build practical software and database-driven applications
+- Develop web and mobile application skills
+- Improve digital marketing and SEO knowledge
+- Prepare for software development and digital marketing opportunities
 
 ---
 
@@ -64,6 +78,4 @@ An academic project focused on managing university laboratories, equipment, and 
 
 - **GitHub:** [@Wasim-amin](https://github.com/Wasim-amin)
 
----
-
-⭐ *Thanks for visiting my profile! Feel free to explore my repositories.*
+⭐ Thanks for visiting my profile!
